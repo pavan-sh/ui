@@ -303,7 +303,7 @@
     "name": "@magicui",
     "homepage": "https://magicui.design",
     "url": "https://magicui.design/r/{name}",
-    "description": "UI Library for Design Engineers. 150+ free and open-source animated components and effects built with React, Typescript, Tailwind CSS, and Motion. Perfect companion for shadcn/ui."
+    "description": "UI Library for Design Engineers. 150+ free and open-source animated components and effects built with React, TypeScript, Tailwind CSS, and Motion. Perfect companion for shadcn/ui."
   },
   {
     "name": "@manifest",
